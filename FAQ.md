@@ -4,3 +4,6 @@ Der Umsatzzähler bezieht sich auf ganze Euro-Beträge. Die Summe der einzelnen 
 
 Relevanter Code: 
 Methode in _updateTurnOverCounterAndAddToDataToBeSigned_  https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java
+
+**"Die Daten des Datenerfassungsprotokolls sind zumindest vierteljährlich auf einem elektronischen externen Medium unveränderbar zu sichern." Jedoch gibt die Erläuterung an: "Als externes Medium können beispielsweise externe Festplatten oder USB-Sticks verwendet werden." Übliche Speichermedien wie USB-Geräte sind jedoch veränderbar. Wie ist der Text hier auszulegen?**
+Das unveränderbar muss sich ja nicht auf das Medium beziehen. Das Exportformat ist aufgrund der kryptographischen Verkettung und der aufgebrachten Signaturen bereits unveränderbar (zumindest die wesentlichen Teile - die Belegsignaturen und deren Verknüpfung). Die Variante USB ist auch deswegen angeführt, weil dies bei einer Vorortkontrolle durch die Finanzverwaltung das Mittel der Wahl sein wird, die Kontrolle am mitgebrachten Laptop sicherzustellen.  
