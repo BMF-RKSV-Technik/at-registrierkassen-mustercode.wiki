@@ -12,6 +12,7 @@ Methode in _updateTurnOverCounterAndAddToDataToBeSigned_ in [DemoCashBox](https:
 
 ***
 **Wie werden Trainingsbuchungen gekennzeichnet?**
+
 29.10.2015
 
 Prinzipiell werden Trainingsbuchungen wie normale Buchungen bis auf die zwei Ausnahmen behandelt:
