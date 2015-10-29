@@ -11,7 +11,7 @@ Methode in _updateTurnOverCounterAndAddToDataToBeSigned_  https://github.com/a-s
 
 
 
-
+***
 
 **"_Die Daten des Datenerfassungsprotokolls sind zumindest vierteljährlich auf einem elektronischen externen Medium unveränderbar zu sichern._" Jedoch gibt die Erläuterung an: "_Als externes Medium können beispielsweise externe Festplatten oder USB-Sticks verwendet werden._" Übliche Speichermedien wie USB-Geräte sind jedoch veränderbar. Wie ist der Text hier auszulegen?**
 
