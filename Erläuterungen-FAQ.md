@@ -1,5 +1,6 @@
 **Wie werden die Beträge zum Umsatzzähler addiert?**
-AKTUALISIERUNG AM 29.10.2015
+
+_**AKTUALISIERUNG AM 29.10.2015**_
 
 **Neu**: Der Umsatzzähler repräsentiert €-Cent Beträge (vorher €). Damit entfällt bei allen Buchungen die Problematik des Rundens.
 
