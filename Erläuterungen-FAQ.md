@@ -7,8 +7,19 @@ AKTUALISIERUNG AM 29.10.2015
 
 
 Relevanter Code: 
-Methode in _updateTurnOverCounterAndAddToDataToBeSigned_  https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java
+Methode in _updateTurnOverCounterAndAddToDataToBeSigned_ in [DemoCashBox](https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java)
 
+
+***
+Wie werden Trainingsbuchungen gekennzeichnet?
+
+Prinzipiell werden Trainingsbuchungen wie normale Buchungen bis auf die zwei Ausnahmen behandelt:
+* Trainingsbuchungen werden nicht zum Umsatzzähler hinzugefügt
+* Statt dem Verschlüsselten Umsatzzähler wird im maschinenlesbaren Code der BASE64-Wert der Zeichenkette "TRAIN" gespeichert (entspricht "VFJBSU4").
+* Die Belege vor und nach der Trainingsbuchung/Trainingsbuchungen werden normal behandelt.
+
+Relevanter Code:
+methode _prepareSignatureData_ in [DemoCashBox](https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java)
 
 
 ***
