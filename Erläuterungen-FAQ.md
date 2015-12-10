@@ -29,6 +29,7 @@ Storno-Belege werden im Feld Umsatzzähler markiert. Statt dem Umsatzzähler wir
 
 ***
 **Wie emuliert man den AES-ICM/CTR Modus mit dem ECB/CFB Modus?**
+
 Der in der RKSV geforderten AES-ICM/CTR Modus steht nicht in allen Kryptographiebibliotheken zur Verfügung. Dieser Modus kann aber recht einfach über die gängigen ECB/CFB Varianten emuliert werden. 
 
 Relevanter Code: Im Democode wird dies in der Methode _updateTurnOverCounterAndAddToDataToBeSigned_ der Klasse [DemoCashBox](https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java) gezeigt.
