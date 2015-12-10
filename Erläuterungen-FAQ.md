@@ -1,4 +1,5 @@
-**WICHTIGE INFORMATION: Die folgenden Informationen sind mit dem BMF abgestimmt. Dies gilt für alle Informationen die auf dieser Seite gegeben werden.**
+**WICHTIGE INFORMATION: Alle Informationen die im Rahmen dieses Github-Projekts bekannt gegeben werden sind mit dem BMF abgestimmt.**
+
 ***
 
 
