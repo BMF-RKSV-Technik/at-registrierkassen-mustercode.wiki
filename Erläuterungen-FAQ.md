@@ -1,14 +1,12 @@
-**Wie werden die Beträge zum Umsatzzähler addiert?**
+**Welche Einheit wird für den Umsatzzähler verwendet, bzw. wird für das Addieren der Steuersätze zum Umsatzzähler verwendet?**
 
-_**AKTUALISIERUNG AM 29.10.2015**_
-
-**Neu**: Der Umsatzzähler repräsentiert €-Cent Beträge (vorher €). Damit entfällt bei allen Buchungen die Problematik des Rundens.
-
-**Alt**: ~~Der Umsatzzähler bezieht sich auf ganze Euro-Beträge. Die Summe der einzelnen MWST-Sätze pro Beleg kann wie folgt eingerechnet werden: Summieren der Beträge der MWST-Sätze mit Berücksichtigung der 2 Nachkommastellen. Das Ergebnis dieser Summe wird kaufmännisch gerundet und zum Umsatzzähler addiert.~~
-
+Der Umsatzzähler repräsentiert €-Cent Beträge (vorher €). Damit entfällt bei allen Buchungen die Problematik des Rundens.
 
 Relevanter Code: 
 Methode in _updateTurnOverCounterAndAddToDataToBeSigned_ in [DemoCashBox](https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java)
+
+**Handelt es sich um Netto/Brutto-Werte im Umsatzzähler bzw. bei den einzelnen Steuersätzen?
+Es werde sowohl im Umsatzzähler als auch bei den einzelnen Steuersätzen die im maschinenlesbaren Code und im DEP-Export-Format enthalten sind, Netto-Beträge verwendet.
 
 
 ***
