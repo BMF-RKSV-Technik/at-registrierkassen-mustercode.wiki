@@ -16,11 +16,14 @@ Es werde sowohl im Umsatzzähler als auch bei den einzelnen Steuersätzen die im
 
 Prinzipiell werden Trainingsbuchungen wie normale Buchungen bis auf die zwei Ausnahmen behandelt:
 * Trainingsbuchungen werden nicht zum Umsatzzähler hinzugefügt
-* Statt dem Verschlüsselten Umsatzzähler wird im maschinenlesbaren Code der BASE64-Wert der Zeichenkette "TRAIN" gespeichert (entspricht "VFJBSU4").
+* Statt dem Verschlüsselten Umsatzzähler wird im maschinenlesbaren Code der BASE64-Wert der Zeichenkette "TRA" gespeichert (entspricht "VFJB").
 * Die Belege vor und nach der Trainingsbuchung/Trainingsbuchungen werden normal behandelt.
 
 Relevanter Code:
 methode _prepareSignatureData_ in [DemoCashBox](https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java)
+
+***
+**Wie werden Stornobuchungen gekennzeichnet?**
 
 
 ***
