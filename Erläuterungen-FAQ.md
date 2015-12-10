@@ -7,6 +7,7 @@ Methode in _updateTurnOverCounterAndAddToDataToBeSigned_ in [DemoCashBox](https:
 
 ***
 **Handelt es sich um Netto/Brutto-Werte im Umsatzzähler bzw. bei den einzelnen Steuersätzen?**
+
 Es werde sowohl im Umsatzzähler als auch bei den einzelnen Steuersätzen die im maschinenlesbaren Code und im DEP-Export-Format enthalten sind, Netto-Beträge verwendet.
 
 
