@@ -1,4 +1,6 @@
-Die folgenden Informationen sind mit dem BMF abgestimmt. Dies gilt für alle Informationen die auf dieser Seite gegeben werden.
+**WICHTIGE INFORMATION: Die folgenden Informationen sind mit dem BMF abgestimmt. Dies gilt für alle Informationen die auf dieser Seite gegeben werden.**
+***
+
 
 **Welche Einheit wird für den Umsatzzähler verwendet, bzw. wird für das Addieren der Steuersätze zum Umsatzzähler verwendet?**
 
