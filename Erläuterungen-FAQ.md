@@ -1,3 +1,5 @@
+Die folgenden Informationen sind mit dem BMF abgestimmt. Dies gilt für alle Informationen die auf dieser Seite gegeben werden.
+
 **Welche Einheit wird für den Umsatzzähler verwendet, bzw. wird für das Addieren der Steuersätze zum Umsatzzähler verwendet?**
 
 Der Umsatzzähler repräsentiert €-Cent Beträge (vorher €). Damit entfällt bei allen Buchungen die Problematik des Rundens.
