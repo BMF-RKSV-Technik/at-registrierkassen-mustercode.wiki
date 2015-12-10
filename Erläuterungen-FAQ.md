@@ -40,6 +40,14 @@ Der in der RKSV geforderten AES-ICM/CTR Modus steht nicht in allen Kryptographie
 Relevanter Code: Im Democode wird dies in der Methode _updateTurnOverCounterAndAddToDataToBeSigned_ der Klasse [DemoCashBox](https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/DemoCashBox.java) gezeigt.
 
 ***
+**Signatur-format**
+
+Das Ergebnis einer ECDSA-Signatur erhält zwei Zahlen: r und s. In vielen Kryptographiebibliotheken werden diese beiden Zahlen im ASN.1 Format repräsentiert. Die JWS-Signatur verwendet aber eine andere Repräsentation für die Darstellung. In der JWS-Darstellung werden die Byte-Arrays der beiden Zahlen konkateniert: R|S. Dies bedeutet:
+
+- Wenn Sie eine JWS-Bibliothek verwenden: Dann müssen Sie sich darum nicht kümmern, da die Bibliothek sich um die richtige Darstellung kümmert. Im Muster-Code werden Beispiele mit zwei verschiedenen JWS-Bibiotheken gegeben.
+- Wenn Sie die Signatur "manuell" erstellen: In diesem Fall erstellen Sie die Signatur entweder über eine Kryptographiebibliothek (z.B. Java, Bouncycastle wie im Muster-Code über die der Klasse [ManualJSWModule](https://github.com/a-sit-plus/at-registrierkassen-mustercode/blob/master/regkassen-core/src/main/java/at/asitplus/regkassen/core/modules/signature/jws/ManualJWSModule.java) dann müssen Sie eine Konvertierung der ASN.1 Darstellung auf die R|S Darstellung vornehmen, um das korrekte Ergebnis in der JWS-Signatur ablegen können. Erstellen Sie die Signatur direkt über eine Smartcard (via APDUs) dann ist typischerweise auch schon die R|S Darstellung gegeben.
+
+***
 **"_Die Daten des Datenerfassungsprotokolls sind zumindest vierteljährlich auf einem elektronischen externen Medium unveränderbar zu sichern._" Jedoch gibt die Erläuterung an: "_Als externes Medium können beispielsweise externe Festplatten oder USB-Sticks verwendet werden._" Übliche Speichermedien wie USB-Geräte sind jedoch veränderbar. Wie ist der Text hier auszulegen?**
 
 Das unveränderbar muss sich ja nicht auf das Medium beziehen. Das Exportformat ist aufgrund der kryptographischen Verkettung und der aufgebrachten Signaturen bereits unveränderbar (zumindest die wesentlichen Teile - die Belegsignaturen und deren Verknüpfung). Die Variante USB ist auch deswegen angeführt, weil dies bei einer Vorortkontrolle durch die Finanzverwaltung das Mittel der Wahl sein wird, die Kontrolle am mitgebrachten Laptop sicherzustellen.  
