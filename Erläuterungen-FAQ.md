@@ -6,6 +6,8 @@
 
 siehe: [Link statt QR Code OCR Kette](https://github.com/a-sit-plus/at-registrierkassen-mustercode/wiki/Link-statt-QR-Code-OCR-Kette)
 
+***
+
 **Welche Einheit wird für den Umsatzzähler verwendet, bzw. wird für das Addieren der Steuersätze zum Umsatzzähler verwendet?**
 
 Der Umsatzzähler repräsentiert €-Cent Beträge (vorher €). Damit entfällt bei allen Buchungen die Problematik des Rundens.
