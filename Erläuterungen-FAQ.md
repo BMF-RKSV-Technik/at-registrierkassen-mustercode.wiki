@@ -2,6 +2,9 @@
 
 ***
 
+**Wie erfolgt das Bereitstellen eines "Links" am Beleg wenn das Aufdrucken der OCR-Kette oder des QR-Codes nicht möglich ist?**
+
+siehe: [Link statt QR Code OCR Kette](https://github.com/a-sit-plus/at-registrierkassen-mustercode/wiki/Link-statt-QR-Code-OCR-Kette)
 
 **Welche Einheit wird für den Umsatzzähler verwendet, bzw. wird für das Addieren der Steuersätze zum Umsatzzähler verwendet?**
 
