@@ -15,7 +15,7 @@ Dabei wird wie folgt vorgegangen:
 
 Der maschinenlesbare Code muss nun beim Aufrufen des "Links" mit dem HTTP-Befehl "GET" abgerufen werden können. Dabei sind folgende Punkte relevant:
 
- - **HTTP-Header**: Es muss der Cotent-Type **application/json** gesetzt sein.
+ - **HTTP-Header**: Es muss der Content-Type **application/json** gesetzt sein.
             
             Content-Type: application/json
  - **Ergebnis**: Es muss das in JSON aufbereitete Ergebnis zurückgegeben werden, wobei der Platzhalter MACHINE-READABLE-CODE mit dem maschinenlesbaren Code (äquivalent zur Darstellung für den QR-Code) ersetzt werden muss.
