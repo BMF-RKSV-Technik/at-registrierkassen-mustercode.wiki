@@ -2,6 +2,7 @@
 ## Darstellung des maschinenlesbaren Codes als "Link"
 
 **ACHTUNG** (Anmerkung 22.01.2016)
+
 Diese Spezifikation wird noch ergänzt, da im Moment nur typische REST-APIs beachtet wurden wo der Link eine Ressource in der URL darstellt. Natürlich werden auch Links unterstützt, die den Prüfcode (siehe HASH-VALUE-8-BASE64-URL unten) z.B.: als URL-Parameter angegeben wird, wie z.B.:
 
             http://www.example.at/getCode?ikkiOyDQ2Bo
