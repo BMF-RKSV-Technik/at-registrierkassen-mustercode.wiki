@@ -5,7 +5,7 @@
 
 Diese Spezifikation wird noch ergänzt, da im Moment nur typische REST-APIs beachtet wurden wo der Link eine Ressource (ID) der URL darstellt. Natürlich werden auch Links unterstützt, die den Prüfcode (siehe HASH-VALUE-8-BASE64-URL unten) in anderer Form kodieren, z.B. über URL Parameter:
 
-            http://www.example.at/getCode?ikkiOyDQ2Bo
+            http://www.example.at/getCode?code=ikkiOyDQ2Bo
 
 Es muss im Wesentlichen nur darauf geachtet werden,
 * dass der Prüfcode als getrennte Entität in der URL ersichtlich ist
