@@ -1,6 +1,15 @@
 
 ## Darstellung des maschinenlesbaren Codes als "Link"
 
+**ACHTUNG** (Anmerkung 22.01.2016)
+Diese Spezifikation wird noch ergänzt, da im Moment nur typische REST-APIs beachtet wurden wo der Link eine Ressource in der URL darstellt. Natürlich werden auch Links unterstützt, die den Prüfcode (siehe HASH-VALUE-8-BASE64-URL unten) z.B.: als URL-Parameter angegeben wird, wie z.B.:
+
+            http://www.example.at/getCode?ikkiOyDQ2Bo
+
+Es muss im Wesentlichen nur darauf geachtet werden,
+* dass der Prüfcode als getrennte Entität in der URL ersichtlich ist
+* dass die unten genannte Spezifikation für den Rückgabewert eingehalten wird.
+
 **Spezifikation**:
 
 Ist es nicht möglich den maschinenlesbaren Code als QR-Code oder als OCR-Kette auf den Beleg zu drucken, kann eine aufgedruckte URL verwendet werden, die den maschinenlesbaren Code über das HTTP-Protokoll auf einem externen Server zur Verfügung stellt.
@@ -49,4 +58,3 @@ Das spezifizierte Verfahren wird anhand eines Beispiels demonstriert.
 		{
 		  "code" : "_R1-AT0_DEMO-CASH-BOX703_496410_2015-12-17T11:22:26_61,33_15,42_38,26_0,00_42,81_udSL0zTzFaA=_b869153bc32a1c9_TZgOKfzheUs=_d7VoZ/nyr/8Mt2NVBZ0L4ivQwdlE3CmCFmz10bA5NXhGQ1QkunsDTqKvOSy//3nO8WT0+ypQqrDXMvyOGOXl9w=="
 		}
-
