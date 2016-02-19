@@ -1,4 +1,6 @@
 
+
+~~
 ## Darstellung des maschinenlesbaren Codes als "Link"
 
 **ACHTUNG** (Anmerkung 22.01.2016)
@@ -58,4 +60,4 @@ Das spezifizierte Verfahren wird anhand eines Beispiels demonstriert.
 		
 		{
 		  "code" : "_R1-AT0_DEMO-CASH-BOX703_496410_2015-12-17T11:22:26_61,33_15,42_38,26_0,00_42,81_udSL0zTzFaA=_b869153bc32a1c9_TZgOKfzheUs=_d7VoZ/nyr/8Mt2NVBZ0L4ivQwdlE3CmCFmz10bA5NXhGQ1QkunsDTqKvOSy//3nO8WT0+ypQqrDXMvyOGOXl9w=="
-		}
+		}~~
