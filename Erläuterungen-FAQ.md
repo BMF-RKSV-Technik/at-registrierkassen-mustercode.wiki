@@ -3,7 +3,7 @@
 ***
 **Brutto vs. Netto**
 
-Das BMF hat heute folgende Information bekanntgegeben. Der Mustercode bzw. die Hinweise auf diese Thematik auf dieser Seite werden in den nächsten Version aktualisiert. Diese Information wird auch in den FAQs der WKO bekannt gegeben:
+Das BMF hat am 10.02. folgende Information bekanntgegeben. Der Mustercode bzw. die Hinweise auf diese Thematik auf dieser Seite werden in den nächsten Version aktualisiert. Diese Information wird auch in den FAQs der WKO bekannt gegeben:
 
 Aufgrund mehrfacher Anfragen und unterschiedlicher Aussagen in den FAQ-WKO und FAQ-Muster-Code erfolgen folgende Klarstellungen durch das BMF:
 
