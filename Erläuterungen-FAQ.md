@@ -1,5 +1,10 @@
 **WICHTIGE INFORMATION: Alle Informationen die im Rahmen dieses Github-Projekts bekannt gegeben werden sind mit dem BMF abgestimmt.**
 
+
+
+Die folgenden Informationen wurden in das Dokument "Festlegungen des BMF zu Detailfragen der Registrierkassensicherheitsverordnung (RKSV) V1.0" übernommen.
+
+
 ***
 **Brutto vs. Netto**
 
