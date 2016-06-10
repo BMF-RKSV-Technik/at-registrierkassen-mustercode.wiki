@@ -7,6 +7,8 @@ ACHTUNG: Die Ergebnisse sind nicht "offiziell" bestätigt - es handelt sich um d
     AES-Key (base64 encoded): "WQRtiiya3hYh/Uz44Bv3x8ETl1nrH6nCdErn69g5/lU="  
 
 ### Beleg 1:
+    Input für Letzter Signatur Wert: Cashbox01
+    SHA256 Hash, davon 8 Bytes im Base64 Format: ByW5rsidWYI=
     Belegnr: "00000000"
     Umsatz: 0
     Verschlüsselter Umsatzzähler: l/swzun6050=
