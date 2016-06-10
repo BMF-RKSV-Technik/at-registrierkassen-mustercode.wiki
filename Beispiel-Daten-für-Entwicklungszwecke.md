@@ -1,3 +1,6 @@
+ACHTUNG: NICHT VON A_SIT PLUS ÜBERPRÜFT. Bitte die Testfälle und das Prüftool für detaillierte Funktionsprüfungen verwenden (siehe Detaildokument, Readme und Releases).
+
+
 Passend zum Issue #91 gibt es hier "Testdaten" zum überprüfen der eigenen Implementation
 
 ACHTUNG: Die Ergebnisse sind nicht "offiziell" bestätigt - es handelt sich um die Ergebnisse der Implementation von wpichler(Python basierende Implementation, AES CRT Mode), 01af (?) und AndreErb (VB, AES CFB Mode)  
