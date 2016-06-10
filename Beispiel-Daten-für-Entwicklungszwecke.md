@@ -1,5 +1,7 @@
 Passend zum Issue #91 gibt es hier "Testdaten" zum überprüfen der eigenen Implementation
 
+ACHTUNG: Die Ergebnisse sind nicht "offiziell" bestätigt - es handelt sich um die Ergebnisse der Implementation von wpichler und 01af  
+
 ### Basis Daten:
     KassenID: "CashBox01"  
     AES-Key (base64 encoded): "WQRtiiya3hYh/Uz44Bv3x8ETl1nrH6nCdErn69g5/lU="  
