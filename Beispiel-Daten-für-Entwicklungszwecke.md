@@ -1,6 +1,6 @@
 Passend zum Issue #91 gibt es hier "Testdaten" zum überprüfen der eigenen Implementation
 
-ACHTUNG: Die Ergebnisse sind nicht "offiziell" bestätigt - es handelt sich um die Ergebnisse der Implementation von wpichler und 01af  
+ACHTUNG: Die Ergebnisse sind nicht "offiziell" bestätigt - es handelt sich um die Ergebnisse der Implementation von wpichler(Python basierende Implementation, AES CRT Mode), 01af (?) und AndreErb (VB, AES CFB Mode)  
 
 ### Basis Daten:
     KassenID: "CashBox01"  
